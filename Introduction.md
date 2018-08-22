@@ -22,7 +22,7 @@ The goal here is NOT to build quickly, but to build with QUALITY, so that the re
 10. A member MUST be married to a member. 
 11. Upon reaching of age (suggesting 25), the child of members MUST agree to the principles of the community for its continued functioning or it will agree to leave. 
 12. An exception to this rule will be if the child is disabled and so unable to function normally in the broader world.
-13. Every effort will be made to assist a child leaving the community to enable them to integrate fully into another community. This may include assistance transportation, housing, clothing, equipment and supplies and money (as needed).
+13. Every effort will be made to assist a child or member leaving the community to enable them to integrate fully into another community. This may include assistance with transportation, housing, clothing, equipment and supplies and money (as needed).
 14. It is fully expected that a well designed community will have ample supplies and ability with which to assist others, including those who wish to move on. This will be done in a positive and supportive manner.
 15. A community exists within a specific geographic location. Outside of this geographic location, the community is NOT defined, according to the definitions given here.
 

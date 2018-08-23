@@ -15,6 +15,7 @@
 1. Use the pattern Interface -> Abstract Class -> Class -> Function
 2. Study these carefully to be sure the nuances are known.
 3. Write code for interoperability, so that it can be used with different frameworks.
+4. Inherit the formatting standard from PHP7. Brace starts on new line. No additional spaces, etc.
 
 ## Motivation
 

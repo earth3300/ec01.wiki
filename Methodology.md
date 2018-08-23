@@ -1,8 +1,8 @@
 ## Available Methodologies
 
 1. [Waterfall](https://en.wikipedia.org/wiki/Waterfall_model)
-2. Incremental
-3. Agile
+2. [Incremental](https://en.wikipedia.org/wiki/Iterative_and_incremental_development)
+3. [Agile](https://en.wikipedia.org/wiki/Agile_software_development)
 
 The waterfall methodology stems from engineering and construction, where it is prohibitive to make changes once design has passed a certain phase. The incremental approach was developed out of deficiencies in the waterfall methodology. Agile (in my understand) reacts the actual process of writing software (although it could combine elements of both the waterfall and incremental methodologies.
 

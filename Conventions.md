@@ -1,0 +1,9 @@
+## Standards
+
+1. Use standards.
+2. Use standard standards.
+3. Use standards that are relevant to the job at hand.
+
+The job at hand is building a community from the ground up. In the preceding ten or twenty years there has been remarkable progress on many fronts. One of these fronts has been in programming methodology. When the ability to write script began, there was work done to establish standards. However, not all platforms that have gained in popularity implemented these standards from the beginning. Thus, the code set developed while methodology and standards developed. While those writing code for popular frameworks may be vaguely aware of this happening around them, there was also a need to retain backward compatibility, so that themes and plugins developed for previous versions would continue to work.
+
+One way to handle this is to develop a standards compliant framework _on top of_ a historically acquired framework. In this way, it doesn't matter what happens to the historical version, it can gradually change (ideally) to become more standards compliant. I have seen one person who had been working on exactly this. (WP Developers Club on Slack). The danger of _not_ doing this is that it teaches bad programming practices to new and upcoming developers while proliferating code that can not be easily used with other frameworks if only because of a different formatting standard. When formatting, one can't have it both ways. It has to be consistent, or the eye will "trip up" over these inconsistencies. In fact, this is one way to spot poorly written code. It often also does not follow a consistent formatting pattern.

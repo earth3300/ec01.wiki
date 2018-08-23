@@ -1,3 +1,24 @@
+## Required
+
 1. Start the page with `<?php.
 2. Do NOT end the page with `?>`.
 3. MUST include at the top `defined('NDA') or exit('Access denied') OR similar.
+4. MUST conform to phpDocumenter standards (https://phpdoc.org/)
+5. MUST begin with a file level DocBlock.
+6. Each structural element MUST have a DocBlock
+7. Use the appropriate tags (http://docs.phpdoc.org/guides/docblocks.html#list-of-tags)
+
+## Recommended
+
+1. Use the pattern Interface -> Abstract Class -> Class -> Function
+2. Study these carefully to be sure the nuances are known.
+3. Write code for interoperability, so that it can be used with different frameworks.
+
+## Motivation
+
+1. Documentation is important.
+2. Cleanly written code is important.
+3. Code that works is important.
+4. Code that doesn't change is important.
+5. Code that others can understand is important.
+6. When the above five points are complete, the job is done.

@@ -1,6 +1,6 @@
 ## Available Methodologies
 
-1. Waterfall
+1. [Waterfall](https://en.wikipedia.org/wiki/Waterfall_model)
 2. Incremental
 3. Agile
 

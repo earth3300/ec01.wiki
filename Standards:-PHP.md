@@ -32,3 +32,10 @@
 1. Keep the code simple and clean. Reduce the use of words.
 2. Keep the delivered HTML simple and clean.
 3. Keep the CSS used simple and clean. 
+
+## Understanding
+
+1. Take the time to understand the code.
+2. Take the time to understand the code.
+3. Take the time to understand the code.
+4. If you don't understand the code, repeat steps #1 to #3.

@@ -1,3 +1,5 @@
+## Integrating Programming with Community Building
+
 Here is where life gets interesting. At the tail end of 20 months of design, comes the integration of programming with code and programming for a community. They are almost the same. Thus the language here is INHERITED from similar language that would be used when programming. This includes the use of MUST, MAY and REQUIRED, according to [RFC2119](https://tools.ietf.org/html/rfc2119).
 
 The language is written in this way in order to be precise. The intent here is to create a community that functions like a well oiled machine. In order for it to do so, the parts must also be constructed to the highest of tolerances and fit together according to a tested design. The machine MUST have a function and operate according to a purpose that allows it to fit within the broader world. 

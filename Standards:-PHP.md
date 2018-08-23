@@ -39,3 +39,11 @@
 2. Take the time to understand the code.
 3. Take the time to understand the code.
 4. If you don't understand the code, repeat steps #1 to #3.
+
+## Schedule
+
+1. Keep a regular schedule.
+2. Get a good night's sleep.
+3. Eat well. Drink pure water.
+4. Exercise regularly, including going for walks.
+5. Sit in nature, watch and do nothing. Observe.

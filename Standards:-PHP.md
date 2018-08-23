@@ -9,6 +9,7 @@
 7. Use the appropriate tags (http://docs.phpdoc.org/guides/docblocks.html#list-of-tags).
 8. Understand the difference between logical operators (|| vs. OR, && vs. AND). 
 9. Use Yoda Speak when evaluating logical conditions `( if ( 2 == $two ) {} )` that that $two will will not evaluate to `2` if it has not already been set. 
+10. Inspect code before using. Do NOT blindly use code that hasn't been manually inspected.
 
 ## Recommended
 
@@ -25,3 +26,9 @@
 4. Code that doesn't change is important.
 5. Code that others can understand is important.
 6. When the above five points are complete, the job is done.
+
+## Simplicity
+
+1. Keep the code simple and clean. Reduce the use of words.
+2. Keep the delivered HTML simple and clean.
+3. Keep the CSS used simple and clean. 

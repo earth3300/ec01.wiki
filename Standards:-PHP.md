@@ -3,10 +3,10 @@
 1. Start the page with `<?php`.
 2. Do NOT end the page with `?>`.
 3. MUST include at the top `defined('NDA') or exit('Access denied')` OR similar.
-4. MUST conform to phpDocumenter standards (https://phpdoc.org/)
+4. MUST conform to phpDocumenter standards (https://phpdoc.org/).
 5. MUST begin with a file level DocBlock.
-6. Each structural element MUST have a DocBlock
-7. Use the appropriate tags (http://docs.phpdoc.org/guides/docblocks.html#list-of-tags)
+6. Each structural element MUST have a DocBlock.
+7. Use the appropriate tags (http://docs.phpdoc.org/guides/docblocks.html#list-of-tags).
 
 ## Recommended
 

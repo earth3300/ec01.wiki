@@ -4,7 +4,7 @@
 2. [Incremental](https://en.wikipedia.org/wiki/Iterative_and_incremental_development)
 3. [Agile](https://en.wikipedia.org/wiki/Agile_software_development)
 
-The waterfall methodology stems from engineering and construction, where it is prohibitive to make changes once design has passed a certain phase. The incremental approach was developed out of deficiencies in the waterfall methodology. Agile (in my understand) reacts the actual process of writing software (although it could combine elements of both the waterfall and incremental methodologies.
+The waterfall methodology stems from engineering and construction, where it is prohibitive to make changes once design has passed a certain phase. The incremental approach was developed out of deficiencies in the waterfall methodology. Agile (in the current understanding of the author) reacts the actual process of writing software (although it could combine elements of both the waterfall and incremental methodologies).
 
 At this stage in the community model development, we have followed the waterfall method in essence. That is, we have realized it is prohibitive to commit a design to build and want to make changes later. It is possible, however, to take the general ideas developed and develop them in an incremental manner. This is the essence of what is called "staging" in the initial overview. We don't have to build the final version of a building on the first go, as long as we leave room for it on the property. We could put up an easily transportable building and then leave it there and work from there will a more robust version is built. If enough thought is put into this the one could complement the other, rather than detract from it.
 

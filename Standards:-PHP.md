@@ -7,6 +7,8 @@
 5. MUST begin with a file level DocBlock.
 6. Each structural element MUST have a DocBlock.
 7. Use the appropriate tags (http://docs.phpdoc.org/guides/docblocks.html#list-of-tags).
+8. Understand the difference between logical operators (|| vs. OR, && vs. AND). 
+9. Use Yoda Speak when evaluating logical conditions `( if ( 2 == $two ) {} )` that that $two will will not evaluate to `2` if it has not already been set. 
 
 ## Recommended
 

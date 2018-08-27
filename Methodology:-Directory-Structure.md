@@ -3,6 +3,7 @@
 1. Separate out configuration files and framework files.
 2. Separate out content from above.
 3. Keep directories at the top level short (terse, not descriptive).
+4. Currently, numbers are used for _content_, (single) letters for everything else.
 
 ## Framework
 

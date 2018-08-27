@@ -12,6 +12,7 @@
 2. Fall back gracefully.
 3. Keep the interface and URL consistent for each.
 4. Have each inherit the same configuration.
+5. No non-PHP browser retrievable files may be in the framework directory.
 
 ## Configuration
 

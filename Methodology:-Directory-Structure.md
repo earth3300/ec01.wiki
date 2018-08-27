@@ -4,6 +4,7 @@
 2. Separate out content from above.
 3. Keep directories at the top level short (terse, not descriptive).
 4. Currently, numbers are used for _content_, (single) letters for everything else.
+5. Separate out PHP from non-PHP (CSS, JS, images, docs, pdfs, etc.).
 
 ## Framework
 

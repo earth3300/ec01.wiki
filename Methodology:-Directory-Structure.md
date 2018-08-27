@@ -8,7 +8,7 @@
 
 1. Have at _least_ one simple and one complex framework.
 2. Fall back gracefully.
-3. Keep the interface and url consistent for each.
+3. Keep the interface and URL consistent for each.
 4. Have each inherit the same configuration.
 
 ## Configuration

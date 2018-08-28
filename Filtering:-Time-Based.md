@@ -5,4 +5,4 @@ The following can be used in an `.htaccess` file:
 
 "Sorry, we are closed."
 
-Note that there is no space between the `>` and `<` signs and the following numbers.
+Note that there is no space between the `>` and `<` signs and the following number.

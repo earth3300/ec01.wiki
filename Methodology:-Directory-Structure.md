@@ -7,7 +7,11 @@
 5. Separate out PHP from non-PHP (CSS, JS, images, docs, pdfs, etc.).
 6. Use whole words, not abbreviations.
 7. The more general is on the left, more specific on the right.
-8. Instead of adding a hyphen "-" to a word, consider using the second word as a directory, so that it reads well.
+8. Instead of hyphen "-", create a directory (to separate words).
+9. Do not create a structure more than four (4) levels deep.
+10. Use words at higher levels that are expected.
+11. Work with it to ensure it works.
+12. Adjust until working well under different scenarios.
 
 ## Framework
 

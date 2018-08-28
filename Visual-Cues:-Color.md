@@ -1,0 +1,1 @@
+Color has been used to differentiate between the various major clusters (arts, trades, academic, applied, etc.) and then also _within_ those clusters (electrician, drywaller, plumber, carpenter). This has been extended to the pages describing those trades and professions, so that there is a greater visual distinction between them (more than just the icon or the word).

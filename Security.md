@@ -21,3 +21,7 @@
 ## Complex
 
 1. Security may be complexity based. (i.e. only those who have achieved profiency, will understand it). 
+
+## Application
+
+1. The above principles can be applied to both the physical, 3D environment as well as to virtual environments.

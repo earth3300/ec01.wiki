@@ -6,7 +6,7 @@
 4. Currently, numbers are used for _content_, (single) letters for everything else.
 5. Separate out PHP from non-PHP (CSS, JS, images, docs, pdfs, etc.).
 6. Use whole words, not abbreviations.
-7. The more general is on the left, more specific on the right.
+7. Place the more general on the left, the more specific towards the right.
 8. Instead of hyphen "-", create a directory (to separate words).
 9. Do not create a structure more than four (4) levels deep.
 10. Use words at higher levels that are expected.

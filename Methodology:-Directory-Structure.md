@@ -5,6 +5,9 @@
 3. Keep directories at the top level short (terse, not descriptive).
 4. Currently, numbers are used for _content_, (single) letters for everything else.
 5. Separate out PHP from non-PHP (CSS, JS, images, docs, pdfs, etc.).
+6. Use whole words, not abbreviations.
+7. The more general is on the left, more specific on the right.
+8. Instead of adding a hyphen "-" to a word, consider using the second word as a directory, so that it reads well.
 
 ## Framework
 

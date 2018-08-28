@@ -23,7 +23,7 @@ Thus, the idea is to give the site an organic "feel" by carefully making use of 
 
 ## 3D Implementation
 
-The idea also is that the process used to filter through clients virtually is also similar to that being used locally, on the ground and in 3D. Thus, if the store is closed after five, reducing the site to a single page (just like looking through a glass window), could actually give the visitor a "homey" feel and make them smile. The other side of this equation is that the potential client may actually be better focused when accessing the site during normal business hours and so by gently guiding them to interact with "you" (virtually), during normal business hours, you increase the chances that you are _also_ in the store at that time and can help them via a phone call at that time.
+The idea also is that the process used to filter through clients virtually is also similar to that being used locally, on the ground and in 3D. Thus, if the store is closed after five, reducing the site to a single page or just a few pages (just like looking through a glass window), could actually give the visitor a "homey" feel and make them smile. The other side of this equation is that the potential client may actually be better focused when accessing the site during normal business hours and so by gently guiding them to interact with "you" (virtually), during normal business hours, you increase the chances that you are _also_ in the store at that time and can help them via a phone call at that time.
 
 ## Not Standard Practice
 

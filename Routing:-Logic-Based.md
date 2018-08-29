@@ -64,7 +64,10 @@ One of the jaw dropping phrases (especially when stated in conjunction with the 
 
 Regardless of this fact (and again in the author's experience), the full use of the power of a UUID is not implemented, likely due in part to the fact that it is not understood. To look at an example of an implementation, one can simply look at the four digit number at the end of the URL given above. The entire URL is terse, yet descriptive. It gives a sense as to the quality of the underlying material. The acronym IETF is very likely an organization and the letters "rfc" can be translated to "request for comment". The four digit number at the end is obviously a serial number given to these requests and there is likely some internal mapping present that will allow one to sort through all of the other "RFCs".
 
+This gives us a hint as to how to begin.
 
+If we restrict our naming schema to eight and only eight digits and then divide these eight digits into two parts, separated by a dot ("."), then we will have almost 100,000,000 unique numbers. The second part to this equation is to not a distinction between a _concept_ and the location of a specific resource, such as an image, PDF or other document. If we make a distinction between a _concept_ and a document and called up in a web page, we need to have something that does that for us. Currently, we have settled on a URL ending with a forward slash "/", so that the actual directory is accessed which then delivers the index file (usually with and .html extension).
 
+However, we also need to keep in mind the meaning of the word "index". This (I believe) was inherited from the index of  a book or library and would be a list of resources that could then be accessed directly. Either the book could be pulled off the shelf, or the page or chapter could be found in the book, after referencing the index. Thus, one way to start would be to consider using this `index.html` file as related to the _concept_ but not a static document.
 
-https://tools.ietf.org/html/rfc4122 (UUID).
+The _other_ aspect of a web page which is important to keep in mind.

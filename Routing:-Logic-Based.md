@@ -21,3 +21,7 @@ For example if viewing a site called: shoes.ca on a smartphone, instead of merel
 9. Fit
 
 Although one could change the order of these questions (such as hikers, men's, size 11, leather, Merrell), the essence is that they all need to be answered (or will be answered by default) when an actual selection is made). The other aspect of this exercise is that the experience of hunting and pecking through a catalog on a smartphone or tablet is more of a visceral and muscular experience than that of looking through a page on a desktop. Since the use of mobile devices has increased dramatically since they were first introduced and since many people use them while walking around or on the bus, it makes sense to try to determine if logic based content delivery is a better approach than merely placing all of one's items or services available on a site and then using a menu based approach.
+
+## Bringing the Filter Front and Center
+
+If I visit my favourite computer store, [Canada Computers](https://www.canadacomputers.com) and look for a new computer, I first have to make it past the front page, which is chock full of things I don't need. I need to find the search bar and hope that it will display what it is I am after. Part of the problem with this approach is that they don't know what I am after, because I haven't told them yet! That is, they are displaying what they think may interest the customer...

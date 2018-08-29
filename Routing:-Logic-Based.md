@@ -40,4 +40,31 @@ If the potential customer _does_ have an item on their mind, they can ask, or he
 
 In contrast, a typical web page might take three to five seconds to load. Anything pat about two or three seconds is likely unnecessary. Then, when the page actually loads (after churning through miles of unnecessary code), it displays a front page which may be equivalent to a store front, with a glass display case. In other words, even after landing on the front page, the customer hasn't actually "entered" the store yet. If the front page is made equivalent to the front door, the next question is what physical direction they are going to turn once they walk in. In larger stores, there may be a sign hanging from the ceiling that shows the direction of the various departments. Finding the one that they want, the customer starts walking in that direction.
 
-They may have to pass by various aisles, all with items that are potentially attractive, but may distract. The store owner or manager has to make the same types of decisions that the web designer does. Where to put the items so that the customers can find what they need and maximize sales. Obviously _everything_ can't be put at the front. 
+They may have to pass by various aisles, all with items that are potentially attractive, but may distract. The store owner or manager has to make the same types of decisions that the web designer does. Where to put the items so that the customers can find what they need and maximize sales. Obviously _everything_ can't be put up at the front. In addition, what might work well to place at the front in one city may be different than in another city. One automotive-turned hardware-turned "everything" store places heavy duty construction equipment at the front in one city, but pots, pans and coffee makers in the front at another. It depends on the type of person who walks in those doors. 
+
+## The distinction between UUID, URN, URI and URLs
+
+Another nuance that was discovered in the quest to standardize and develop a system that multiple people could use and agree upon was the distinction between UUIDs, URNs, URIs and URLs. These are arcane, nuanced distinctions that I am sure most people would rather not think about. At the same time, understanding them can help us construct a web page that will deliver what people need and in a consistent manner that can be replicated. 
+
+For example, in my reading of the space program, I came across a fellow who realized that the need for standardization was important. When dealing with thousands of people, thousands and thousands of documents, and complex parts and equipment that all needed to work well together, one of the concepts that was developed was the need for a sort of "universal resource identifier". The "resource" could be a person, a piece of equipment, a document or a web page. Whatever that resource _was_, it would be helpful to specify what it was, so that it could be located. One can easily see that we would be dealing with very large numbers very quickly.
+
+From this came a document entitled "A Universally Unique IDentifier (UUID) URN Namespace". The abstract to this document states:
+
+> This specification defines a Uniform Resource Name namespace for
+   UUIDs (Universally Unique IDentifier), also known as GUIDs (Globally
+   Unique IDentifier).  A UUID is 128 bits long, and can guarantee
+   uniqueness across space and time.  UUIDs were originally used in the
+   Apollo Network Computing System and later in the Open Software
+   Foundation's (OSF) Distributed Computing Environment (DCE), and then
+   in Microsoft Windows platforms.
+
+Source: https://tools.ietf.org/html/rfc4122 
+
+One of the jaw dropping phrases (especially when stated in conjunction with the phrase "originally used in the Apollo Network Computing System") is the phrase "and can guarantee uniqueness across space and time". To understand the implications of this, one needs to go back to the original intent of the Apollo. It wasn't _just_ to go to the Moon! (But that is a topic for another day). 
+
+Regardless of this fact (and again in the author's experience), the full use of the power of a UUID is not implemented, likely due in part to the fact that it is not understood. To look at an example of an implementation, one can simply look at the four digit number at the end of the URL given above. The entire URL is terse, yet descriptive. It gives a sense as to the quality of the underlying material. The acronym IETF is very likely an organization and the letters "rfc" can be translated to "request for comment". The four digit number at the end is obviously a serial number given to these requests and there is likely some internal mapping present that will allow one to sort through all of the other "RFCs".
+
+
+
+
+https://tools.ietf.org/html/rfc4122 (UUID).

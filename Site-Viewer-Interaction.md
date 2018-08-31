@@ -2,7 +2,7 @@
 2. Normally, when a viewer walks into a store or other place of service or knowledge, they move through the structure in a certain order and can only see certain things at a time. Consider how you as the store owner or service provider can anticipate that interaction and mimic it on your site.
 3. Consider how this process can be displayed in a consistent manner from smartphone to tablet to desktop.
 4. Consider that the desktop contains vastly more screen area and so that tablet type interaction as envisioned above could be moved to a sidebar, likely on the left, as a navigational tool.
-5. Consider whether or not the smartphone user should be able to access the desktop site easily, or being encouraged to use a larger screen for certain types of interactions. That is, not all information can (or should) be displayed as easily on a small screen as it can on a large.
+5. Consider whether or not the smartphone user should be able to access the desktop site easily, or be encouraged to use a larger screen for certain types of interactions. That is, not all information can (or should) be displayed as easily on a small screen as it can on a large.
 
 ## What is in Mind When a Viewer Visits Your Site
 

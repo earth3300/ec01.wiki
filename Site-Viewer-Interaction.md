@@ -23,3 +23,4 @@ From here, we can develop a set of questions posed to the viewer that can be sta
 3. Most (if not all) questions will be required (or it should be questioned as to whether or not they should be there).
 4. When a question is not open to being answered, it will be clear that it is disabled (it will be opaque and disabled or not have a box around it highlighting it as the current answerable question).
 5. Included in the question and answer set is a question asking whether or not it is o.k. to remember the answers.
+6. Radio buttons (not checkboxes) will be used to make it clear (from the viewers and from a programming perspective) that only one selection is allowed from the choices provided.

@@ -10,4 +10,6 @@
 2. Remembering these main ideas can assist both the viewer and the store owner. Once processed and stored, the decisions made do not need to be made again (all things being equal).
 3. Asking the viewer's permission is important. If they do not consent to the information being stored, do not store the information.
 4. Conversely, the ability to store information (even before the user is logged in with an account) via cookies (and their corresponding associations on the server) can be used to benefit both the viewer and the store owner. Thus, explicitly asking the viewer questions, and receiving and remembering these questions can be much more powerful than merely letting the viewer click on menu items or search for an item via a search bar.
-5.
+5. The store owner (or service or knowledge provider) has spent considerable time researching and understanding their area of expertise. They know it well and can pass on that knowledge to assist the viewer in finding what they need.
+6. For example, within the idea cluster that the viewer comes in with may be price, when, what, urgency and criticalness. In the experience of the author the emphasize usually falls on the price and the "what", but not so much (or at all) on the urgency and criticalness of the item.
+7.

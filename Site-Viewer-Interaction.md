@@ -15,3 +15,11 @@
 7. As an example of the interplay of the urgency and criticality, an item can be requested to be delivered within the day, though it may not be critical what the viewer needs to accomplish that day. However, an item can be critical, but not urgent. I need it to operate this equipment, but I don't need that equipment till next week (or next year). However, without that part, the equipment _won't_ function.
 
 From here, we can develop a set of questions posed to the viewer that can be stated as such. The incentive to do so (as opposed from a more passive method), is that they will (a) be remembered (b) the viewer can pick up directly from where they picked up on the next visit (when they hit the front page), (c) this can translate into a cleaner, minimal interface on a smartphone or tablet and act as a sidebar (perhaps left hand side) on a desktop monitor.  
+
+## Question Behaviour
+
+1. All relevant questions are visible when viewing the site (perhaps directly at the front page).
+2. Only one question can be answered at a time.
+3. Most (if not all) questions will be required (or it should be questioned as to whether or not they should be there).
+4. When a question is not open to being answered, it will be clear that it is disabled (it will be opaque and disabled or not have a box around it highlighting it as the current answerable question).
+5. Included in the question and answer set is a question asking whether or not it is o.k. to remember the answers.

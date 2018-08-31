@@ -8,3 +8,6 @@
 
 1. Typically, a viewer (in the author's experience) has a few main ideas in mind when visiting a brick and mortar store. These may be a brand, a look or an image of the product they are after. As (in the author's experience) only a few main ideas can be kept in mind at any one time. Therefore mimicking the order in which these ideas are there and would be preferred to be processed (according to the viewer) will make it easier for the viewer.
 2. Remembering these main ideas can assist both the viewer and the store owner. Once processed and stored, the decisions made do not need to be made again (all things being equal).
+3. Asking the viewer's permission is important. If they do not consent to the information being stored, do not store the information.
+4. Conversely, the ability to store information (even before the user is logged in with an account) via cookies (and their corresponding associations on the server) can be used to benefit both the viewer and the store owner. Thus, explicitly asking the viewer questions, and receiving and remembering these questions can be much more powerful than merely letting the viewer click on menu items or search for an item via a search bar.
+5.

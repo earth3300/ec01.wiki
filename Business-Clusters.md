@@ -14,4 +14,14 @@ The essence of capitalism is competition, yet for businesses and organizations t
 12. Defined time marks should be set and agreed upon in advance for renewal of participation. In the early phases, this time period can be shorter. However, overall, a general time frame for renewal could be set at five years. If the business does not renew their membership within that time, then they will have agreed in advance to have moved on.
 13. A business member in the cluster will agree not to interfere (actively or passively) with the activities or other businesses in the cluster.
 14. As each business in the cluster is distinct, it will be expected that they will be physically located in a building that is separate from the other businesses in the cluster. In this way, members can operate freely within that business, while not having to cross paths with members in the other businesses in the cluster, while on duty and working.
-15. To sum, the principles of developing classes in programming can be inherited for developing the distinction of each business within the cluster. They are loosely coupled, and support each other through their public "API". This allows them the freedom to change structure internally, as long as they still provide their publicly available services as stated.  
+15. To sum, the principles of developing classes in programming can be inherited for developing the distinction of each business within the cluster. They are loosely coupled, and support each other through their public "API". This allows them the freedom to change structure internally, as long as they still provide their publicly available services as stated.
+
+## Example
+
+Each business can enhance its product or service through a website. However, understanding the technicalities of operating a website efficiently, securely and safely requires considerable effort. Consider the following quote from the Apache [documentation](https://httpd.apache.org/docs/2.4/howto/htaccess.html):
+
+> In the case of RewriteRule directives, in .htaccess context these regular expressions must be re-compiled with every request to the directory, whereas in main server configuration context they are compiled once and cached. Additionally, the rules themselves are more complicated, as one must work around the restrictions that come with per-directory context and mod_rewrite. Consult the Rewrite Guide for more detail on this subject.
+
+The second consideration is one of security. You are permitting users to modify server configuration, which may result in changes over which you have no control. Carefully consider whether you want to give your users this privilege. Note also that giving users less privileges than they need will lead to additional technical support requests. Make sure you clearly tell your users what level of privileges you have given them. Specifying exactly what you have set AllowOverride to, and pointing them to the relevant documentation, will save yourself a lot of confusion later. 
+
+...

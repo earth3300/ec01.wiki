@@ -4,4 +4,4 @@ In contrast, when a person visits a brick and mortar store and walks through the
 
 Thus, the key difference here is that the customer is being _asked_, and the answers to the questions given are _remembered_. In a typical web page that does not use cookies and for which the user is not logged in, there is no way of remembering any decisions made by the viewer. This is how a web page is constructed. It has no memory. Further, an use of the technology developed to provide that web page _with_ a memory is typically used behind the scenes, without it being obvious of _what_ is being stored or _how_. Just recently (in the past year), have websites been required to state they are using cookies, but this is just a simple flag stating that cookies are being used, but not how.
 
- 
+By moving this up a notch and making use of the ability of a web page or site to have a memory, while asking the viewer a question and giving them the option to store the answer to that question on the device, we can change the complexion of the interaction with a site and make it much more useful for both site owner and viewer alike.

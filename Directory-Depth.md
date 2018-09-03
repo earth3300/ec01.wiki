@@ -24,5 +24,6 @@ could then become:
 -p (cabinet)
   -plugins-1 (drawer-1)
   -plugins-2 (drawer-2)
+```
 
 and all we would need to do is to switch between the one plugin folder and the other. This could be very handy for different configurations. To make it clear what we are doing, we would need to definitely separate the plugins cabinet from the engine cabinet. This works out to a general rule to "wrap" a directory containing a set of functionality with another directory, much like a block of code is wrapped by a `div`. This then allows it to be modified or moved around at a later time in a much easier fashion than otherwise.

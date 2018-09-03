@@ -1,9 +1,10 @@
 Separating out functionality, while providing for the capability to version is tricky. In general, versioning could be likened to having a separate drawer in a cabinet that would have similar, but updated components. In order to allow an update to occur in an atomic fashion (similar to pushing a chute or auger over to another bin), the next one needs to be ready or close by. Thus, the general structure could look like this:
 
-```-main`
-`  -sub`
-`     -sub-1`
-`     -sub-2
+```
+-main
+  -sub
+    -sub-1
+    -sub-2
 ```
 
 The directory `sub` would then act like a cabinet for the two drawers, `sub-1` and `sub-2`. Nothing would happen in the `sub` directory, except those two subdirectories. In order to keep the total directory depth to a minimum, the `-main` directory could be then restricted to the `engine` (or framework) files OR the `config` files, but not both.
@@ -12,12 +13,15 @@ In the case of WordPress, the `config` is placed within the `engine` cabinet, an
 
 For example:
 
-`-p` (cabinet)
-`  -plugins` (drawer)
+```
+-p (cabinet)
+  -plugins (drawer)
+```
 
 could then become:
 
-`-p` (cabinet)
-`  -plugins-2` (drawer-2)
+```
+-p (cabinet)
+  -plugins-2 (drawer-2)
 
 and all we would need to do is to switch between the one plugin folder and the other. This could be very handy for different configurations. To make it clear what we are doing, we would need to definitely separate the plugins cabinet from the engine cabinet.

@@ -1,0 +1,1 @@
+1. No one may manage another without full knowledge of and experience in the tasks required of the one being managed.

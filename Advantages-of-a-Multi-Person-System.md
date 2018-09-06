@@ -6,3 +6,4 @@ For example, tasks that require a level of technical knowledge have to do with c
 
 The challenge is to determine the number of people required to perform the various levels to a sufficient degree of quality, so that all tasks performed can be done to a high degree of precision and kept to a high standard. The model for the community developed so far includes 144 people (6 clusters of 36 people each, where each cluster is made of six dwellings of four people each, arranged in a symmetrical fashion). Is this the right number of people, or could it be that more or fewer would be better.
 
+If we invest in a fund, we might consider that a 10% return is doing well, yet one could also argue that aiming for an order of magnitude improvement (10 fold) or two orders of magnitude (100 fold), would be better, for different reasons. For example, when a seed of corn is planted in the spring, it is expected to produce a plant that will yield a cob. 

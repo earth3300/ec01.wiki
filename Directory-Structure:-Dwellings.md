@@ -1,1 +1,5 @@
 The directory structure for this community (Multi-Person System) has been set up for work, but not living. However, there may be no real need for a directory structure _related_ to dwellings, other than the design and that is the realm of the architect, for which there _is_ a directory.  Instead, it may work that each user of the community (member) is granted a user account, for which there is accommodation, through the single letter, top level directory, `/u`. 
+
+This then, translates nicely into the application of the clusters developed. Although they are currently pictured as a single circle around a commons area and imply dwellings, it would make more sense to be flexible as to who is where with respect to dwellings, but less flexible as to who is where with respect to work. 
+
+The idea would be to mirror all of the work done for the directory structure as directly as is feasible into the real world environment. That is, equipment and supplies can be likened to a static asset. However, the work process is dynamic.  There can be a direct translation of this into the programming environment (i.e. codeset) and back again. In many respects they are similar. 

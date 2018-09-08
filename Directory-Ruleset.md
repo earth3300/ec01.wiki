@@ -1,5 +1,5 @@
 1. A directory SHOULD NOT be created unless it is expected to be used.
-2. A directory MAY be empty.
+2. A directory MAY be empty, if it is expected to be used on a regular basis, such as for upgrades, but MAY NOT be left empty indefinitely. 
 3. A directory name should be short, terse, yet descriptive.
 4. Directory names with single characters SHOULD be reserved for top level directories.
 5. A directory name MAY be split up into two directories (one below the other in terms of hierarchy) rather than using a hyphen.

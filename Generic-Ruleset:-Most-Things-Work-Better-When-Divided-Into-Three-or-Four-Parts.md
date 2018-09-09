@@ -1,0 +1,5 @@
+"Keep everything as simple as possible, but no simpler."
+
+Whatever the problem is, it appears to work better when divided into about three or four parts. Dividing something into only two parts often doesn't give enough differentiation between those parts. For example, the theme of a site involves images, style sheets, HTML and the logic required to deliver it. This alone is four parts. Included as well may be the logic required to construct the style sheet (now available in SASS, for example). In addition, the logic required to deliver the HTML (and style) may depend on the purpose of the site or of the page. This may have nothing to do with the overall look. So, we easily have five or six components to divide things out into. If we do this and recognize that degree of complexity, then it may make things that much easier when making changes.
+
+For example, the overall look of the site may remain the same, but there may be subtle differences needed based on sub pages or natural subdivisions within the site. Thus, dividing the entire functionality into only two parts may result into confusion as to which is logic and which is theme based.

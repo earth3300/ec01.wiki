@@ -1,10 +1,10 @@
-After months of wading through complexity and batting down the bulrushes, the marsh of PHP and WordPress (yes, you) is starting to look more like a planned garden. The path to this pond lay in putting complexity in a bin, then shutting the door and dealing with the concept, not the complexity.
+After months of wading through complexity and batting down the bulrushes, the marsh of PHP and the historic WordPress codeset is starting to look more like a planned garden. The path to this pond lay in putting complexity in a bin, then shutting the door and dealing with the concept, not the complexity.
 
 1. Create a directory structure that makes sense.
 2. Separate media files from HTML. Keep them as peers.
 3. Separate PHP files from both media files and HTML. Keep them as peers.
 4. Mirror the directory structure created for the HTML in the media directory.
-5. Create a simple plugin that pulls the media files in that match the HTML directory.
+5. Create a plugin that pulls the media files in that match the HTML directory.
 6. List the media files in valid HTML.
 
 Thus:
@@ -33,4 +33,4 @@ Since I have already enforced a rule whereby all images have only a three charac
 
 WordPress does not natively pull in files in the image directory. In order for it to recognize images, they have to be in the database. However, this creates a layer of complexity we may want to do without. This mean all our front end work (of battling through the bulrushes) results in a much simpler and more resilient system.
 
-Not only that, but since we have also used a class which places all WordPress hooks outside of it, we could actually just place this function inside the image directory and have it generate the images in that directory, with very few modifications. Here is the [plugin](https://gist.github.com/earth3300/3f9ed7ae03ee715d4b1bfe1b12a16075) to use with WordPress and here is the plugin to place in the image directory as an `index.php` file and have it automatically generate valid HTML. 
+Not only that, but since we have also used a class which places all WordPress hooks outside of it, we could actually just place this file inside the image directory and have it generate the HTML to display the images in that directory, with very few modifications. Here is the [plugin](https://gist.github.com/earth3300/3f9ed7ae03ee715d4b1bfe1b12a16075) to use with WordPress.

@@ -4,8 +4,7 @@ After months of wading through complexity and batting down the bulrushes, the ma
 2. Separate media files from HTML. Keep them as peers.
 3. Separate PHP files from both media files and HTML. Keep them as peers.
 4. Mirror the directory structure created for the HTML in the media directory.
-5. Create a plugin that pulls the media files in that match the HTML directory.
-6. List the media files in valid HTML.
+5. Create a plugin that pulls the media files in that match the HTML directory and outputs these as valid HTML.
 
 Thus:
 

@@ -1,0 +1,1 @@
+Multiple Protected Folders for PHP Server Only Accessible Files means greater complexity when protecting. If this layer of protection fails, is corrupted or not working for some reason, that may have to be traced through multiple folders. Placing a single layer of protection in a single folder is easier than placing that same type of protection in multiple folders.

@@ -41,37 +41,37 @@ Genetics  GENE GNT GN
 Cognition  COGN COG CG
 Logic  LOGC LGC LG
 
-Gardening
-Cultivating
-Planting
-Watering
-Weeding
-Harvesting
-Processing
+Gardening  GARD GAR GR
+Cultivating  CULT CLT CL
+Planting  PLNT PLN PL
+Watering  WATR WTR WT
+Weeding  WEED WDG WD
+Harvesting  HARV HRV HR
+Processing  PROC PRC PR
 
-Monitoring
-Analysis
-Writing
-Audio
-Photography
-Video
-Presenting
+Monitoring  MONI MTR MN
+Analysis  ANAL ANL AN
+Writing  WRIT WRT WR
+Audio  AUDI AUD AD
+Photography  PHOT PHT PH
+Video  VIDE VID VD
+Presenting  PRES PRS PR
 
-Care
-Clothing
-Hair
-Shoes
-Physio
-Nutrition
+Care  CARE CRE CR
+Clothing  CLTH CLT CL
+Hair  HAIR HAR HR
+Shoes  SHOE SHO SH
+Physio  PHYS PHY PH
+Nutrition  NUTR NTR NT
 
-Commons
+Commons CMMN CMN CM
 
 II. What and How
 
-Nature
-Building
-Equipment
-Supply
+Nature  NATU NAT NT
+Building  BLDG BLD BL
+Equipment EQMT EQM EQ
+Supply  SUPP SUP SP
 Resource  RESR RES RE
 Standard  STND STN ST
 Process  PROC PRC PR

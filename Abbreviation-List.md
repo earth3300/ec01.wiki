@@ -33,67 +33,67 @@ Sculpture  SCULPT SCUL SCL SC
 Pottery  POTRY POTT POT PT
 Saxophone  SAXPH SAXP SAX SX
 
-Academic  ACAD ACD AC
+Academic  ACDMC ACAD ACD AC
 Mathematics  MATH MTH MT
 Physics  PHYS PHY PH
 Chemistry  CHEM CHM CH
-Genetics  GENE GNT GN
-Cognition  COGN COG CG
-Logic  LOGC LGC LG
+Genetics  GENET GENE GNT GN
+Cognition  COGNI COGN COG CG
+Logic  LOGIC LOGC LGC LG
 
-Gardening  GARD GAR GR
-Cultivating  CULT CLT CL
-Planting  PLNT PLN PL
-Watering  WATR WTR WT
-Weeding  WEED WDG WD
-Harvesting  HARV HRV HR
-Processing  PROC PRC PR
+Gardening  GARDG GARD GAR GR
+Cultivating  CULTI CULT CLT CL
+Planting  PLNTG PLNT PLN PL
+Watering  WATRG WATR WTR WT
+Weeding  WEEDG WEED WDG WD
+Harvesting  HARVT HARV HRV HR
+Processing  PROCS PROC PRC PR
 
-Monitoring  MONI MTR MN
-Analysis  ANAL ANL AN
-Writing  WRIT WRT WR
-Audio  AUDI AUD AD
-Photography  PHOT PHT PH
-Video  VIDE VID VD
-Presenting  PRES PRS PR
+Monitoring  MONIT MONI MTR MN
+Analysis  ANALY ANAL ANL AN
+Writing  WRITG WRIT WRT WR
+Audio  AUDIO AUDI AUD AD
+Photography  PHOTO PHOT PHT PH
+Video  VIDEO VIDE VID VD
+Presenting  PRESG PRES PRS PR
 
 Care  CARE CRE CR
-Clothing  CLTH CLT CL
+Clothing  CLTHG CLTH CLT CL
 Hair  HAIR HAR HR
-Shoes  SHOE SHO SH
-Physio  PHYS PHY PH
-Nutrition  NUTR NTR NT
+Shoes  SHOES SHOE SHO SH
+Physio  PHYSI PHYS PHY PH
+Nutrition  NUTRI NUTR NTR NT
 
-Commons CMMN CMN CM
+Commons COMMN CMMN CMN CM
 
 II. What and How
 
-Nature  NATU NAT NT
+Nature  NATUR NATU NAT NT
 Building  BLDG BLD BL
-Equipment EQMT EQM EQ
-Supply  SUPP SUP SP
-Resource  RESR RES RE
-Standard  STND STN ST
-Process  PROC PRC PR
-Design  DESN DSN DS
-Project  PROJ PRO PR
-Structure  STRU STR ST
-Information  INFO INF IN
+Equipment EQUIP EQMT EQM EQ
+Supply  SUPPL SUPP SUP SP
+Resource  RESRC RESR RES RE
+Standard  STNDR STND STN ST
+Process  PROCS PROC PRC PR
+Design  DESGN DESN DSN DS
+Project  PROJT PROJ PRO PR
+Structure  STRUC STRU STR ST
+Information  INFOM INFO INF IN
 News  NEWS NWS NW
-Communication  COMM COM CO
-Product PROD PRD PR
-Service  SERV SER SE
-Wholesale  WHOL WHO WH
-Storefront  STOR STR ST
+Communication  COMMN COMM COM CO
+Product PRODT PROD PRD PR
+Service  SERVC SERV SER SE
+Wholesale  WHOLS WHOL WHO WH
+Storefront  STORE STOR STR ST
 
-Recovery  RECY REC RC  
+Recovery  RECVY RECY REC RC  
 
 III. Why  WHY WH
 
-Ethics  ETHC ETH ET
-Sustainability  SUST SUS SU
-Religion  RELN REL RL
-Other  OTHR OTH OT
+Ethics  ETHIC ETHC ETH ET
+Sustainability  SUSTN SUST SUS SU
+Religion  RELGN RELN REL RL
+Other  OTHER OTHR OTH OT
 ```
 
 ## Notes
@@ -107,7 +107,7 @@ Other  OTHR OTH OT
 
 ## Brief Analysis
 
-A quick look at the abbreviations shows that a three letter abbreviation may be the easiest to work with, given the above criteria. 
+A quick look at the abbreviations shows that a three to five letter abbreviation may be the easiest to work with, given the above criteria. 
 
 ## Status 
 

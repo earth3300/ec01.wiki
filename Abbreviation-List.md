@@ -95,3 +95,20 @@ Sustainability  SUST SUS SU
 Religion  RELN REL RL
 Other  OTHR OTH OT
 ```
+
+## Notes
+
+1. No duplicates.
+2. No similarity to commonly used abbreviations (i.e. YYZ)
+3. Long enough to be understood intuitively, with a minimum of help.
+4. Short enough to be brief.
+5. Easy to sound out silently.
+6. Easy to call out verbally, without misunderstanding letters.
+
+## Brief Analysis
+
+A quick look at the abbreviations shows that a three letter abbreviation may be the easiest to work with, given the above criteria. 
+
+## Status 
+
+The abbreviations in the list are a first draft. This message will be removed or updated as necessary.

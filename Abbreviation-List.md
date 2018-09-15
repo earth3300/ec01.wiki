@@ -2,7 +2,7 @@
 I. Who and Where (Clusters)
 
 Trade  TRAD TRD TR
-Carpentry  CARP CAR CR
+Carpentry  CPTY CPY CR
 Electrical  ELEC ELE EL
 Plumbing  PLUM  PLM PL
 Mechanical  MECH MCH MC

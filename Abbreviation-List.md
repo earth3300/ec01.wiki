@@ -1,44 +1,45 @@
 ```
 I. Who and Where (Clusters)
-Trade
-Carpentry
-Electrical
-Plumbing
-Mechanical
-Welding
-Masonry
+
+Trade  TRAD TRD TR
+Carpentry  CARP CAR CR
+Electrical  ELEC ELE EL
+Plumbing  PLUM  PLM PL
+Mechanical  MECH MCH MC
+Welding  WELD WLD WL
+Masonry  MASN MSN MS
 
 Cafe
-Storage
-Baking
-Cooking
-Serving
-Cleanup
-Recycling
+Storage  STOR STR ST
+Baking BAKG BAK BK
+Cooking  COOK CKG CK
+Serving  SERV SRV SR
+Cleanup  CLNP CLN CL 
+Recycling  RECY REC RE
 
-Applied
-Engineering
-Architecture
-Landscaping
-Permaculture
-Programming
-Robotics
+Applied  APPL APL AP
+Engineering  ENGN ENG EG
+Architecture  ARCH ARC AR
+Landscaping  LAND LND LN
+Permaculture  PERM PRM PE
+Programming  PROG PRG PR
+Robotics  ROBO RBT RB 
 
-Arts
-Piano
-Violin
-Painting
-Sculpture
-Pottery
-Saxophone
+Arts  ARTS ART AR
+Piano  PIAN PNO PN 
+Violin  VIOL VLN VL
+Painting  PNTG PNT PN
+Sculpture  SCUL SCL SC
+Pottery  POTT POT PT
+Saxophone  SAXP SAX SX
 
-Academic
-Mathematics
-Physics
-Chemistry
-Genetics
-Cognition
-Logic
+Academic  ACAD ACD AC
+Mathematics  MATH MTH MT
+Physics  PHYS PHY PH
+Chemistry  CHEM CHM CH
+Genetics  GENE GNT GN
+Cognition  COGN COG CG
+Logic  LOGC LGC LG
 
 Gardening
 Cultivating

@@ -1,23 +1,23 @@
 ```
 I. Who and Where (Clusters)
 
-Trade  TRAD TRD TR
-Carpentry  CPTY CPY CR
-Electrical  ELEC ELE EL
-Plumbing  PLUM  PLM PL
-Mechanical  MECH MCH MC
-Welding  WELD WLD WL
-Masonry  MASN MSN MS
+Trade  TRADE TRAD TRD TR
+Carpentry  CRPTY CPTY CPY CR
+Electrical  ELECT ELEC ELE EL
+Plumbing  PLUMB PLUM PLM PL
+Mechanical  MECHA MECH MCH MC
+Welding  WELDG WELD WLD WL
+Masonry  MASNR MASN MSN MS
 
-Cafe
-Storage  STOR STR ST
-Baking BAKG BAK BK
-Cooking  COOK CKG CK
-Serving  SERV SRV SR
-Cleanup  CLNP CLN CL 
-Recycling  RECY REC RE
+Cafe  CAFE CAF CF
+Storage  STORG STOR STR ST
+Baking BAKNG BAKG BAK BK
+Cooking  COOKG COOK CKG CK
+Serving  SERVG SERV SRV SR
+Cleanup  CLNUP CLNP CLN CL 
+Recycling  RECYL RECY REC RE
 
-Applied  APPL APL AP
+Applied  APPLD APPL APL AP
 Engineering  ENGN ENG EG
 Architecture  ARCT ARC AR
 Landscaping  LAND LND LN
@@ -26,12 +26,12 @@ Programming  PROG PRG PR
 Robotics  ROBO RBT RB 
 
 Arts  ARTS ART AR
-Piano  PIAN PNO PN 
-Violin  VIOL VLN VL
-Painting  PNTG PNT PN
-Sculpture  SCUL SCL SC
-Pottery  POTT POT PT
-Saxophone  SAXP SAX SX
+Piano  PIANO PIAN PNO PN 
+Violin  VIOLN VIOL VLN VL
+Painting  PAINT PNTG PNT PN
+Sculpture  SCULPT SCUL SCL SC
+Pottery  POTRY POTT POT PT
+Saxophone  SAXPH SAXP SAX SX
 
 Academic  ACAD ACD AC
 Mathematics  MATH MTH MT

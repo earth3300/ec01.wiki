@@ -19,7 +19,7 @@ Recycling  RECY REC RE
 
 Applied  APPL APL AP
 Engineering  ENGN ENG EG
-Architecture  ARCH ARC AR
+Architecture  ARCT ARC AR
 Landscaping  LAND LND LN
 Permaculture  PERM PRM PE
 Programming  PROG PRG PR

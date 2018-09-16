@@ -66,29 +66,31 @@ Nutrition  NUTRI NUTR NTR NT
 
 Commons COMMN CMMN CMN CM
 
-II. What and How
+II. What
 
 Nature  NATUR NATU NAT NT
 Building  BLDG BLD BL
 Equipment EQUIP EQMT EQM EQ
 Supply  SUPPL SUPP SUP SP
 Resource  RESRC RESR RES RE
-Standard  STNDR STND STN ST
-Process  PROCS PROC PRC PR
 Design  DESGN DESN DSN DS
-Project  PROJT PROJ PRO PR
 Structure  STRUC STRU STR ST
 Information  INFOM INFO INF IN
-News  NEWS NWS NW
-Communication  COMMN COMM COM CO
 Product PRODT PROD PRD PR
+
+III. How HOW
+
+Standard  STNDR STND STN ST
+Process  PROCS PROC PRC PR
+Project  PROJT PROJ PRO PR
+Communication  COMMN COMM COM CO
+News  NEWS NWS NW
 Service  SERVC SERV SER SE
 Wholesale  WHOLS WHOL WHO WH
 Storefront  STORE STOR STR ST
-
 Recovery  RECVY RECY REC RC  
 
-III. Why  WHY WH
+IV. Why  WHY WH
 
 Ethics  ETHIC ETHC ETH ET
 Sustainability  SUSTN SUST SUS SU

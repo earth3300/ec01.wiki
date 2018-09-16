@@ -1,5 +1,5 @@
 ```
-I. Who and Where (Clusters)
+I. Where WHR (Clusters)
 
 Trade  TRADE TRAD TRD TR
 Carpentry  CRPTY CPTY CPY CR
@@ -66,7 +66,7 @@ Nutrition  NUTRI NUTR NTR NT
 
 Commons COMMN CMMN CMN CM
 
-II. What
+II. What  WHA
 
 Nature  NATUR NATU NAT NT
 Building  BLDG BLD BL

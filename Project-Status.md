@@ -1,4 +1,4 @@
-## Dec. 2016
+### Dec. 2016
 
 Begin outline of model. Develop schematics.
 

@@ -4,15 +4,15 @@ Three months on property of builder with 30 years experience, currently developi
 
 ### Dec. 2016
 
-Begin outline of model. Develop schematics.
+While spending two and a half weeks in an off grid straw bale house owned by an experience solar installer and working on connecting the data sent from a remote monitor to his website server, had time to begin the outline of the community model which is pretty much the same 21 months later. Included schematics, dimensions and a rough estimate of cost.
 
 ### Winter 2017
 
-Write book (177 pages). In draft status.
+Wrote down everything I could think of that a community would need, filling 177 pages (link available upon request). This document is still in draft status. Also made a number of lists, including equipment, supplies and people. Went through the NOC (National Occupation Classification) to ensure had most if not all of the main occupations in the list.
 
 ### Summer 2017 
 
-Survey of Peterborough-Ottawa-North Bay Region (including Belleville and Cornwall).
+Was able to complete a survey of Peterborough-Ottawa-North Bay Region (including Belleville, Cornwall and Huntsville) that began from Orillia.  The main trip started by working for a carnival as a ride operator. Although the work was not glorious, behind the glitter was machinery and it is that machinery which would also function very well as a backbone to an actual community startup. One of the pieces of machinery was hidden in a trailer. Well insulated, it was a powerful three phase generator, complete with a 500 gallon diesel tank. This setup was able to provide all of the power for the carnivals many rides. A smaller setup provided power just for the bunks, after the carnival had shut down for the night.
 
 ### Fall 2017
 

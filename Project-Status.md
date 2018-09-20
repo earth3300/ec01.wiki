@@ -28,7 +28,7 @@ Programming and developing simpler directory structure.
 
 ### Fall 2018
 
-Documentation, Refining and Verifying. Ready to begin implementing structure. In the quest to simplify presentation and reduce the number of parts that can break, came up with a single file ([`index.php`](https://gist.github.com/earth3300/3f9ed7ae03ee715d4b1bfe1b12a16075)) that lists image, video or audio files automatically, when placed in a directory. It does not inspect the URL, for security reasons. It merely picks up any image, audio or video files, up to a default of 12, and then wraps them in the appropriate HTML. Although simple, it is useful for displaying work in progress as the link to the directory can be shared. What is there is all that is shown. There are no links going anywhere else, by design.
+Documentation, Refining and Verifying. Ready to begin implementing structure. In the quest to simplify presentation and reduce the number of parts that can break, came up with a single file ([`index.php`](https://gist.github.com/earth3300/3f9ed7ae03ee715d4b1bfe1b12a16075)) that lists image, video or audio files automatically, when placed in a directory. It does not inspect the URL, for security reasons. It merely picks up any image, audio or video files, up to a default of 12, and then wraps them in the appropriate HTML. Although simple, it is useful for displaying work in progress as the link to the directory can be shared. What is there is all that is shown. There are no links going anywhere else, by design. It works together with the [stylesheet](https://gist.github.com/earth3300/fb900729aeba2f1cde4e4ef2e1902f0a), which it expects to find at `/0/media/theme/style.css` and displays the video and audio files in a dark theme for better viewing. 
 
  
  

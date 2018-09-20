@@ -16,7 +16,9 @@ Was able to complete a survey of Peterborough-Ottawa-North Bay Region (including
 
 ### Fall 2017
 
-Build Shelter Prototype #2.
+Four weeks on the property of an experienced solar installer, living off grid. All power produced from solar panels. 48 V system. Ran mitre saw and table saw on this system continuously, throughout the day with no problems and no lag. Built prototype #3 of the micro cabin shelter system. The goal is to build a shelter that can be used within a short period of time (1-3 days), then live in that shelter, while continuing to build it out. Designed to be used in a modular fashion. Time and materials permitting, then also build out an office and kitchen module, which would co-exist on an area defined as a patio. Important to make it rodent proof, including steel or other rodent impervious material on the bottom of any shelter modules.
+
+Build Shelter Prototype #3.
 
 ### Winter 2018
 

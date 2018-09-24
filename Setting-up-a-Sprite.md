@@ -1,0 +1,3 @@
+A sprite is a transparent image that contains a variety of smaller images. These smaller images are referenced using their location on the larger image using a window, so that only the smaller image that is needed can be seen. This is useful for when a variety of images need to be displayed on a web page. That is, instead of sending each smaller separately over the internet, only the one image is sent. 
+
+This concept is being used...

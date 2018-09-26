@@ -8,3 +8,5 @@
 1. [Icons](https://github.com/earth3300/ec01/wiki/Icons)
 1. [Integrating Programming with Community Development](https://github.com/earth3300/ec01/wiki/Integrating-Programming-with-Community-Development)
 1. [Directory Structure: Methodology](https://github.com/earth3300/ec01/wiki/Directory-Structure:-Methodology)
+1. [Multi-Year Access](https://github.com/earth3300/ec01/wiki/Multi-Year-Access-(MYA))
+1. [Principles for Self Emergent Organization](https://github.com/earth3300/ec01/wiki/Principles-of-Self-Emergent-Organization/_edit)

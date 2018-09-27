@@ -11,3 +11,4 @@
 1. [Multi-Year Access](https://github.com/earth3300/ec01/wiki/Multi-Year-Access-(MYA))
 1. [Principles for Self Emergent Organization](https://github.com/earth3300/ec01/wiki/Principles-of-Self-Emergent-Organization/_edit)
 1. [Does Increased Order Make Information More Authoritative?](https://github.com/earth3300/ec01/wiki/Does-Increased-Order-Make-Information-More-Authoritative%3F)
+1. [Pulling it All Together: The Wiki Approach](https://github.com/earth3300/ec01/wiki/Pulling-it-All-Together:-The-Wiki-Approach)

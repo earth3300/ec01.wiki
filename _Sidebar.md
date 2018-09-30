@@ -12,3 +12,7 @@
 1. [Principles for a Self Organizing System](https://github.com/earth3300/ec01/wiki/Principles-for-a-Self-Organizing-System)
 1. [Does Increased Order Make Information More Authoritative?](https://github.com/earth3300/ec01/wiki/Does-Increased-Order-Make-Information-More-Authoritative%3F)
 1. [Pulling it All Together: The Wiki Approach](https://github.com/earth3300/ec01/wiki/Pulling-it-All-Together:-The-Wiki-Approach)
+1. [Down, Then Out](https://github.com/earth3300/ec01/wiki/Down,-Then-Out)
+1. [Filtering](https://github.com/earth3300/ec01/wiki/Filtering)
+1. [Layers](https://github.com/earth3300/ec01/wiki/Layers)
+1. [Why Bother](https://github.com/earth3300/ec01/wiki/Why-Bother)

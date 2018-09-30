@@ -8,7 +8,7 @@
 1. [Integrating Programming with Community Development](https://github.com/earth3300/ec01/wiki/Integrating-Programming-with-Community-Development)
 1. [Directory Structure: Methodology](https://github.com/earth3300/ec01/wiki/Directory-Structure:-Methodology)
 1. [Multi-Year Access](https://github.com/earth3300/ec01/wiki/Multi-Year-Access-(MYA))
-1. [Principles of Self Emergent Organization](https://github.com/earth3300/ec01/wiki/Principles-of-Self-Emergent-Organization/)
+1. [Principles of Self Emergent Organization](https://github.com/earth3300/ec01/wiki/Principles-for-Self-Emergent-Organization)
 1. [Principles for a Self Organizing System](https://github.com/earth3300/ec01/wiki/Principles-for-a-Self-Organizing-System)
 1. [Does Increased Order Make Information More Authoritative?](https://github.com/earth3300/ec01/wiki/Does-Increased-Order-Make-Information-More-Authoritative%3F)
 1. [Pulling it All Together: The Wiki Approach](https://github.com/earth3300/ec01/wiki/Pulling-it-All-Together:-The-Wiki-Approach)

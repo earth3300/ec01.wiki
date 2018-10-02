@@ -25,11 +25,11 @@ all map to:
 
 => /a/ec01-html
 
-/sto => /e/store (not exactly)
+/sto => /e/store (not exactly, as plugins are used with the WordPress core to make this happen)
 
 /wki => /e/wiki (i.e. MediaWiki)
 
-/dis => /e/forum (i.e. Discourse, Discuss, etc.)
+/dis => /e/forum (i.e. Discourse)
 
 /how/proj => /e/project (i.e. Feng Office).
 ```

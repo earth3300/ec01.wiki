@@ -13,4 +13,4 @@
 2. Hexagon diameter (d) = distance between two vertices (i.e. the long diagonal).
 3. Area of a hexagon (A) = 5.196 x radius of the hexagon (r) squared.
 4. Radius of a hexagon = d/2.
-5. Thus, the formula for calculating the area of a hexagon ( A = 5.196 r²) is similar to the formula for calculating the area of a circle (A = 3.14159 r² or pi r²).
+5. Thus, the formula for calculating the area of a hexagon ( A = 5.196 r<sup>2</sup>) is similar to the formula for calculating the area of a circle (A = 3.14159 r² or pi r²).

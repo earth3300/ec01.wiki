@@ -1,0 +1,1 @@
+Although the small is easy to overlook, in fact, many small things are building blocks for the larger. This is why it is important to treat these small items with care. A good way to proceed appears to be to deal with the small and the large simultaneously. Then it can be seen how the one interacts with the other.

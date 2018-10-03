@@ -9,7 +9,7 @@
 
 ## Calculations
 
-1. Hexagon diameter (d) = Cluster Diameter (D) / 4.143 (approximately).
+1. Hexagon diameter (d) = Cluster Diameter (D) / 4.143 (approximately), when fitting five hexagons across and these hexagons are tessellated (not edge to edge).
 2. Hexagon diameter (d) = distance between two vertices (i.e. the long diagonal).
 3. Area of a hexagon (A) = 5.196 x radius of the hexagon (r) squared.
 4. Radius of a hexagon = d/2.

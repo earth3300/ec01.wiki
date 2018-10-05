@@ -13,7 +13,13 @@
 11. Work with it to ensure it works.
 12. Adjust until working well under different scenarios.
 
-## Framework
+## Configuration
+
+1. Separate out the various levels of functions.
+2. Separate out site specific values like site title and description from development and production values.
+3. Keep the main switching mechanism separate from all lower level constant values.
+
+## Frameworks
 
 1. Have at _least_ one simple and one complex framework.
 2. Fall back gracefully.
@@ -21,9 +27,15 @@
 4. Have each inherit the same configuration.
 5. No non-PHP browser retrievable files may be in the framework directory.
 
-## Configuration
+##  Working with Multiple Frameworks From the Same Domain Name
 
-1. Separate out the various levels of functions.
-2. Separate out site specific values like site title and description from development and production values.
-3. Keep the main switching mechanism separate from all lower level constant values.
- 
+1. A top level directory in the URL can be used to determine which framework is being called.
+2. The top level directory should ALWAYS refer to the same framework, for consistency.
+3. An exception may be when the minimal framework is needed for a fallback, or during development.
+
+###  Question
+
+4. Should all frameworks be in the `/e` directory?
+5. If a framework is in the `/1` directory, then it breaks Rule #2 (above).
+6. If a framework is in the `/e` directory, then it is more difficult to work with for different developers.
+7. If a framework is in the `/e` directory AND needs plugins to match, these plugins and themes _could_ be in the `/e` directory. If not, then they need to be in the `/p` directory BUT then the `/p` directory needs a directory structure to MATCH the `/e` directory. It currently does not have this.

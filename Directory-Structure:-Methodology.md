@@ -39,3 +39,4 @@
 5. If a framework is in the `/1` directory, then it breaks Rule #2 (above).
 6. If a framework is in the `/e` directory, then it is more difficult to work with for different developers.
 7. If a framework is in the `/e` directory AND needs plugins to match, these plugins and themes _could_ be in the `/e` directory. If not, then they need to be in the `/p` directory BUT then the `/p` directory needs a directory structure to MATCH the `/e` directory. It currently does not have this.
+8. Following another rule, the top level category does not need a separate name. Therefore could keep the `/p` directory at the top level and as a peer of `/e`, BUT make the plugins and themes needed for all other ADDITIONAL frameworks a part of their respective directory in the `/e` directory. Thus, `/store` would have a plugins, theme and core directory within it. (It would need to load its own constant set as a result!).

@@ -12,3 +12,6 @@ Color has been used to differentiate between the various major clusters (arts, t
 - Light Green 3: #d9ead3
 - Light Cyan 3: #d0e0e3
 - Light Purple 3: #d9d2e9
+
+6. Names chosen for colors should be consistent with a standard naming schema with wide use.
+7. Names chosen for hues between the major colors should be consistent with a naming schema with wide use.

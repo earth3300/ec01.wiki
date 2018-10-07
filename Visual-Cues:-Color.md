@@ -13,5 +13,5 @@ Color has been used to differentiate between the various major clusters (arts, t
 - Light Cyan 3: #d0e0e3
 - Light Purple 3: #d9d2e9
 
-6. Names chosen for colors should be consistent with a standard naming schema with wide use, such as [X11](https://en.wikipedia.org/wiki/Web_colors#X11_color_names)
+6. Names chosen for colors should be consistent with a standard naming schema with wide use, such as [X11](https://en.wikipedia.org/wiki/Web_colors#X11_color_names).
 7. Names chosen for hues between the major colors should be consistent with a naming schema with wide use, such as [X11](https://en.wikipedia.org/wiki/Web_colors#X11_color_names). There will be more variation in names given to colors for hues that fall between the major color divisions.

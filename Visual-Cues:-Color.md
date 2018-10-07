@@ -8,7 +8,7 @@ Color has been used to differentiate between the various major clusters (arts, t
 
 - Light Red 3: #f4cccc
 - Light Orange 3: #fce5cd
-- Light Yellow 3: #fff2cc-
+- Light Yellow 3: #fff2cc
 - Light Green 3: #d9ead3
 - Light Cyan 3: #d0e0e3
 - Light Purple 3: #d9d2e9

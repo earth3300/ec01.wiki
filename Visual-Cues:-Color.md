@@ -6,9 +6,9 @@ Color has been used to differentiate between the various major clusters (arts, t
 4. This has been chosen as the light colors presented by Google Draw.
 5. These are: 
 
-a. Light Red 3: #f4cccc
-b. Light Orange 3: #fce5cd
-c. Light Yellow 3: #fff2cc
-d. Light Green 3: #d9ead3
-e. Light Cyan 3: #d0e0e3
-f. Light Purple 3: #d9d2e9
+- Light Red 3: #f4cccc
+- Light Orange 3: #fce5cd
+- Light Yellow 3: #fff2cc-
+- Light Green 3: #d9ead3
+- Light Cyan 3: #d0e0e3
+- Light Purple 3: #d9d2e9

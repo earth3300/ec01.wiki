@@ -15,4 +15,4 @@ Color has been used to differentiate between the various major clusters (arts, t
 
 6. Names chosen for colors should be consistent with a standard naming schema with wide use, such as [X11](https://en.wikipedia.org/wiki/Web_colors#X11_color_names).
 7. Names chosen for hues between the major colors should be consistent with a naming schema with wide use, such as [X11](https://en.wikipedia.org/wiki/Web_colors#X11_color_names). There will be more variation in names given to colors for hues that fall between the major color divisions.
-8. If colors are selected for display on an HTML page, it is recommended to explicitly specify all foreground and background colors, including links, hover links, active links and visited links, as per the [W3C recommendation](https://www.w3.org/QA/Tips/color).
+8. If colors are selected for display on an HTML page, it is recommended to explicitly specify all foreground and background colors, including links, hover links, active links and visited links, as per the [W3C recommendation](https://www.w3.org/QA/Tips/color). If this is not done, then no colors should be specified to let the Web browser defaults set the color scheme. 

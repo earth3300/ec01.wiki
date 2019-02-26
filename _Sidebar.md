@@ -18,3 +18,4 @@
 1. [Layers](https://github.com/earth3300/ec01/wiki/Layers)
 1. [Why Bother](https://github.com/earth3300/ec01/wiki/Why-Bother)
 1. [Multi-Person Access](https://github.com/earth3300/ec01/wiki/Multi-Person-Access-(MPA))
+1. [Web Page Architecture](https://github.com/earth3300/ec01/wiki/Web-Page-Architecture)

@@ -19,3 +19,9 @@ So, there are technical reasons for including the "www" and usability reasons fo
 The site map is typically left as an afterthought, in the experience of the author. This is strange, especially when considering that it is vital to finding out what the site contains. After all, if all this effort is being put into making the information public, wouldn't it make sense to allow people to find that information, by providing a structured method for doing so. This isn't something that is new, by any stretch of the imagination. Tables of contents and indexes have been around as long as published books have. They should be an integral part of a website, but aren't. In fact the "index" page of a website likely took its cue from the index of a book. But the hint hasn't been taken, and people generally use the front page like a book cover, not as a listing of what is on the site.
 
 However, once a book cover is opened, one of the first pages to find is the index, or Table of Contents. With this as a backdrop, it makes sense to use the first page of the static cached pages as the Table of Contents or index of those pages. This is easy enough to do. There are site map plugins that can perform this task. All they need to do is to point the page they create to this page. Done!
+
+<h2>Proposed Pages and IDs</h2>
+
+* Home (1)
+* Content (2)
+* News (3)

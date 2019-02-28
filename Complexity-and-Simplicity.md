@@ -13,3 +13,5 @@ To take a "run" at this idea, we need to start with what happens when a URL is a
 Arguments in favour of going without the "www" may point out that the URL is shorter, and that "www" then doesn't need to be typed before the domain to access it. It may look cleaner and then people don't feel that they need to say the three "w"s when pronouncing the domain name. 
 
 So, there are technical reasons for including the "www" and usability reasons for leaving it out.
+
+<h2>Site Map</h2>

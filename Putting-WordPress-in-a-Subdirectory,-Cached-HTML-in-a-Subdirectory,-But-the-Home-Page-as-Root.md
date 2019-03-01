@@ -34,6 +34,7 @@ RewriteRule . /index.php [L]
 When WordPress creates a new page, it assumes it begins at the root, unless told otherwise. If we want to place all pages within a subdirectory, we need to tell it that. To do that, we need to set the parent automatically on post save, which we can do.
 
 ```
+/wp-includes/functions.php:3257
 /**
  * Retrieve the WordPress home page URL.
  *

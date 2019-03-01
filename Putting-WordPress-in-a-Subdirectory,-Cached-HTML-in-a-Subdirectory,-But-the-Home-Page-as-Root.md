@@ -51,12 +51,14 @@ When WordPress creates a new page, it assumes it begins at the root, unless told
  * @return string Homepage location.
  */
 function _config_wp_home( $url = '' ) {
-  if ( strpos( '/a', $url ) !== FALSE && defined( 'WP_HOME' ) ) {
-      return untrailingslashit( WP_HOME );
+  if( ! is_admin() && WP_ROOT == $url )
+  {
+    return WP_ROOT;
   }
   else {
-    return $url;
+    return WP_HOME;
   }
 }
+
 ```
 

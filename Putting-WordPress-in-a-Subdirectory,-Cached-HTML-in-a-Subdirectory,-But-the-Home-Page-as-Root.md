@@ -46,3 +46,6 @@ else {
 }
 ```
 
+<h2>Problems Encountered</h2>
+
+When working from a new site install to moving directories around, a `403-Forbidden` error is encountered when attempting to access the static cached directory (called `/a` in this case). For some reason--even though the server is instructed to use `/index.php`, which is in the root of the set of files being used, it does not find this index file, but instead is stuck on the file that isn't there. The directive states that if what is being accessed is neither a file nor a directory, that it is to use `/index.php`, but it does not do this. It is not sure why this is.

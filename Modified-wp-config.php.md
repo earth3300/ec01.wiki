@@ -67,7 +67,6 @@ define( 'WP_MEMORY_LIMIT', '40M' );
 /** Last Default: 256M */
 define( 'WP_MAX_MEMORY_LIMIT', '256M' );
 
-
 if ( '127.0.0.1' == $_SERVER['SERVER_ADDR'] )
 {
   /** This is safe only in the local (protected) environment. */

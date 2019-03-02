@@ -31,13 +31,13 @@ define('DB_CHARSET', 'utf8');
 /** The Database Collate type. Don't change this if in doubt. */
 define('DB_COLLATE', '');
 
-/** Default: true (false to minimize database size.) */
+/** Default: true (false to minimize database size). */
 define( 'WP_POST_REVISIONS', false );
 
 /** Default: 60 [seconds](0 to disable or increase as needed: ^ db size). */
 define( 'AUTOSAVE_INTERVAL', 0 );
 
-/** Default: false (true to overwrite edits: fewer files and MBs). */
+/** Default: false (true to overwrite edites: fewer files and MBs). */
 define( 'IMAGE_EDIT_OVERWRITE', true );
 
 /** Default: 30 */
@@ -46,16 +46,16 @@ define( 'EMPTY_TRASH_DAYS', 30 );
 /** Default: false (true for increased security). */
 define( 'DISALLOW_UNFILTERED_HTML', true );
 
-/** Default: false (true: Disable plugin and theme file editing) */
+/** Default: false (true: Disable plugin and theme file editing). */
 define( 'DISALLOW_FILE_EDIT', true );
 
-/** Default: false. (true: Disable plugin updating and deleting) */
+/** Default: false. (true: Disable plugin updating and deleting). */
 define( 'DISALLOW_FILE_MODS', true );
 
-/** Default: false (When true, disables plugin updating & deleting) */
+/** Default: false (When true, disables plugin updating & deleting). */
 define( 'WP_AUTO_UPDATE_CORE', false );
 
-/** Default: false (true for better performance. Set up server side cron.) */
+/** Default: false (true for better performance. Set up server side cron). */
 define( 'DISABLE_WP_CRON', true );
 
 /** Default: 60 (seconds). */
@@ -66,6 +66,7 @@ define( 'WP_MEMORY_LIMIT', '40M' );
 
 /** Last Default: 256M */
 define( 'WP_MAX_MEMORY_LIMIT', '256M' );
+
 
 if ( '127.0.0.1' == $_SERVER['SERVER_ADDR'] )
 {

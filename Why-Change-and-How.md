@@ -16,3 +16,9 @@ Third, the word "cache" is in the path because the `cache` directory is containe
 
 This leaves the word `/cache` in the root of the directory. Now this directory is starting to see the light of day. If, for instance, this word was changed to `/html`, we would be done. All HTML that the site generates can be placed here. This is in fact what ietf.org for its Internet Standards drafts. See, for example: [https://tools.ietf.org/html/rfc8089](https://tools.ietf.org/html/rfc8089). This article is in a subdomain, which can be see on the left, and the word `/html` can be seen on the right, balancing the structure out.
 
+<h2>Placing the Front Page at the Root of the Domain</h2>
+
+It is very easy to place the entirety of the content WordPress generates into a subdomain. All that needs to be done is to set `WP_HOME` to that subdomain. This would look like this: `define( 'WP_HOME', 'https://domain-name.com/html` );` If `WP_HOME` was set like this, all pages and posts created would automatically appear in the `/html` directory, including the front page. But what if we do not want to make such a drastic change. People are used to seeing the front page of a web site as "https://domain-name.com" and it would be disconcerting, even if mildly so, to have "https://domain-name.com" to always forward to: "https://domain-name.com/html/". After all, if we are the HTML wizards we pretend to be and technology is so advanced, surely it would not be so difficult to keep the front page as the bare root of the domain, and then put all subsequent pages as `/html`, would it?
+
+Apparently it is not that straightforward. 
+

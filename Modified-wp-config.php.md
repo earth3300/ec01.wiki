@@ -93,7 +93,6 @@ else
 /** Where the core WordPress files reside, relative to site root. */
 define( 'WP_SITEURL', SITE_PROTOCOL . SITE_SERVER_NAME . '/e' );
 
-
 if ( ! defined( 'SITE_ROOT_PATH' ) ){
   define( 'SITE_ROOT_PATH', rtrim( __DIR__, '/e' ) );
 }

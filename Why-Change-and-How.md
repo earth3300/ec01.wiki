@@ -59,4 +59,4 @@ function wp_bundle_cache_content( $post_id )
 }
 
 ```
-
+The difference is that there would be a check for whether or not the page was the front page. In addition, a check needs to be performed for the `/html` index page, which is being used as an actual "index" page. Thus, it will provide a list of all the pages (and posts) on a site exactly as a site map would do.

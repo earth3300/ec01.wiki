@@ -22,3 +22,5 @@ It is very easy to place the entirety of the content WordPress generates into a 
 
 Apparently it is not that straightforward. 
 
+When `WP_HOME` is set in the configuration file of WordPress `wp-config.php`, it is accessed every time a reference is needed to the URL of the site. This includes when a page is being created by the WordPress core files and functions. Externally, all that needs to be done is to set `WP_HOME` to the bare domain when only the bare domain is requested, and then to add the `/html` part when it is not. However, internally, when a page is created, this distinction is not available. This means that the process needs to be captured on a post save and that distinction made. This can be done, but it is not as easy as one might imagine at first glance.
+

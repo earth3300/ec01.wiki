@@ -22,3 +22,4 @@
 1. [Complexity and Simplicity](https://github.com/earth3300/ec01/wiki/Complexity-and-Simplicity)
 1. [Subdirectory, Subdirectory, Root](https://github.com/earth3300/ec01/wiki/Putting-WordPress-in-a-Subdirectory%2C-Cached-HTML-in-a-Subdirectory%2C-But-the-Home-Page-as-Root/_edit)
 1. [Modified wp-config.php](https://github.com/earth3300/ec01/wiki/Modified-wp-config.php)
+1. [Why Change and How](https://github.com/earth3300/ec01/wiki/Why-Change-and-How)

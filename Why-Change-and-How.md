@@ -26,6 +26,8 @@ When `WP_HOME` is set in the configuration file of WordPress `wp-config.php`, it
 
 <h2>Adjusting the URL on Page Creation</h2>
 
+The code would look something like this:
+
 ```
 /** On save post, cache post */
 add_action( 'save_post', 'wp_bundle_cache_content' );

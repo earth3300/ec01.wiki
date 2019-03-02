@@ -24,3 +24,37 @@ Apparently it is not that straightforward.
 
 When `WP_HOME` is set in the configuration file of WordPress `wp-config.php`, it is accessed every time a reference is needed to the URL of the site. This includes when a page is being created by the WordPress core files and functions. Externally, all that needs to be done is to set `WP_HOME` to the bare domain when only the bare domain is requested, and then to add the `/html` part when it is not. However, internally, when a page is created, this distinction is not available. This means that the process needs to be captured on a post save and that distinction made. This can be done, but it is not as easy as one might imagine at first glance.
 
+<h2>Adjusting the URL on Page Creation</h2>
+
+```
+/** On save post, cache post */
+add_action( 'save_post', 'wp_bundle_cache_content' );
+
+/**
+ * Cache the content. Overwrite is assumed.
+ * 1. Get the post object.
+ * 2. Need any directories.
+ * 3. Make sure the directory in which to write exists
+ * 4. Wrap the contents in proper HTML and add heading (title) and time stamp.
+ * 5. Print the file to disk.
+ * @param int $post_id
+ * @return --
+ */
+function wp_bundle_cache_content( $post_id )
+{
+  if ( ! wp_is_post_revision( $post_id ) && ! wp_is_post_autosave( $post_id ) ) {
+    //and not trash
+    $post = get_post( $post_id );
+    $slug = get_post_field( 'post_name', $post_id );
+    if ( $path = wp_bundle_get_cache_path( $post_id, $post -> post_type, $slug ) ) {
+      $file = $path . SITE_ARTICLE_FILE;
+      $article = wp_bundle_content_wrap( $post );
+      if ( $result = wp_bundle_cache_path_check( $path , $file ) ){
+        $result = file_put_contents( $file, $article );
+      }
+    }
+  }
+}
+
+```
+

@@ -49,11 +49,11 @@ define( 'DISALLOW_UNFILTERED_HTML', true );
 /** Default: false (true: Disable plugin and theme file editing). */
 define( 'DISALLOW_FILE_EDIT', true );
 
-/** Default: false. (true: Disable plugin updating and deleting). */
-define( 'DISALLOW_FILE_MODS', true );
+/** Default: false (true: disable ALL updates: core, plugin, etc.). */
+define( 'AUTOMATIC_UPDATER_DISABLED', false );
 
-/** Default: false (When true, disables plugin updating & deleting). */
-define( 'WP_AUTO_UPDATE_CORE', false );
+/** Values: true|false|minor. Default: minor.*/
+define( 'WP_AUTO_UPDATE_CORE', 'minor' );
 
 /** Default: false (true for better performance. Set up server side cron). */
 define( 'DISABLE_WP_CRON', true );
@@ -153,5 +153,11 @@ if ( !defined('ABSPATH') )
 
 /** Sets up WordPress vars and included files. */
 require_once(ABSPATH . 'wp-settings.php');
+
+/**
+ * Notes.
+ *
+ * @link https://codex.wordpress.org/Configuring_Automatic_Background_Updates
+ */
 
 ```

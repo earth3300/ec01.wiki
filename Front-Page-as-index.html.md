@@ -17,3 +17,34 @@ add_filter( 'get_sample_permalink', base_cache_adjust_sample_permalink );
 ```
 This can be found at this [gist](https://gist.github.com/earth3300/7577e49aa9d8160d1b8222f781b10394).
 
+Also:
+
+```
+/**
+ * Filters the permalink for a page.
+ *
+ * @since 1.5.0
+ *
+ * @example apply_filters(
+ *   'page_link',
+ *    string $link,
+ *    int $post_id,
+ *    bool $sample
+ * );
+ *
+ * @param string $link    The page's permalink.
+ * @param int    $post_id The ID of the page.
+ * @param bool   $sample  Is it a sample permalink.
+ */
+function base_cache_filter_page_link( $permalink, $post_ID, $sample )
+{
+  if( strpos( $permalink, '/home' ) !== FALSE ) {
+    $link = str_replace( '/a/home', '', $permalink );
+  }
+  return $link;
+}
+add_filter( 'page_link', 'base_cache_filter_page_link' );
+```
+
+Filters the page permalink, even the sample permalink (check).
+

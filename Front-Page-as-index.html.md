@@ -5,18 +5,6 @@ The option to this is to have an exception for the front page. The difficulty wi
 Filtering the permalink using the following code did the trick.
 
 ```
-function base_cache_adjust_sample_permalink( $permalink, $post_ID )
-{
-  if( 'home' == $permalink[1] ) {
-    $arr[0] = str_replace( '/a/', '', $permalink[0] );
-    $arr[1] = '';
-  }
-  return $arr;
-}
-add_filter( 'get_sample_permalink', base_cache_adjust_sample_permalink );
-```
-This can be found at this [gist](https://gist.github.com/earth3300/7577e49aa9d8160d1b8222f781b10394).
-
 Also:
 
 ```
@@ -46,5 +34,6 @@ function base_cache_filter_page_link( $permalink, $post_ID, $sample )
 add_filter( 'page_link', 'base_cache_filter_page_link' );
 ```
 
-Filters the page permalink, even the sample permalink (check).
+Filters the page permalink, even the sample permalink. Therefore the first filter (for the sample permalink) is not needed.
 
+This can be found at this [gist](https://gist.github.com/earth3300/7577e49aa9d8160d1b8222f781b10394).

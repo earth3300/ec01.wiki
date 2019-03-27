@@ -24,3 +24,4 @@
 1. [Modified wp-config.php](https://github.com/earth3300/ec01/wiki/Modified-wp-config.php)
 1. [Why Change and How](https://github.com/earth3300/ec01/wiki/Why-Change-and-How)
 1. [One Site, Multiple Engines](https://github.com/earth3300/ec01/wiki/One-Site,-Multiple-Engines)
+1. [Handling Internal vs External Directory Structures](https://github.com/earth3300/ec01/wiki/Handling-Internal-vs.-External-Directory-Structures)

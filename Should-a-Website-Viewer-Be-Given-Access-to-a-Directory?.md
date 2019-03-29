@@ -40,5 +40,7 @@ This then results in the script:
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule . /index.php [L]
 </IfModule>
+
+# END WordPress
 ```
 which is one line shorter than the original.

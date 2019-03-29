@@ -27,7 +27,7 @@
 
 The above script has one line commented out; the line that gives a browser access to a directory. Normally, if a directory is present, the script will allow the browser to attempt to view that directory. This can lead to a security risk if that directory should not be viewed. This can happen if a common blogging platform called WordPress is installed in the root of the site. When this happens, `wp-includes` and `wp-admin` could potentially be viewed by merely directing the browser to `domain.com/wp-admin/`. When that happens, the browser will do as instructed and attempt to view that directory, unless that option is turned off by `Options -Indexes`.
 
-But if the `.htaccess` file at the root of the site directory does no provide an exception for viewing directories, then the request will _always_ be routed through `/index.php` (at the root of the site) _unless_ the browser is accessing a file. The first file the server looks for by default is `/index.html`. Thus, if this file is present, the server will return that. If it is not, the server will be routed through `/index.php`.
+But if the `.htaccess` file at the root of the site directory does not provide an exception for viewing directories, then the request will _always_ be routed through `/index.php` (at the root of the site) _unless_ the browser is accessing a file. The first file the server looks for by default is `/index.html`. Thus, if this file is present, the server will return that. If it is not, the server will be routed through `/index.php`.
 
 This then results in the script:
 

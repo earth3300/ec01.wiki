@@ -16,3 +16,5 @@ This is typically _not_ the default. The default is usually to place all files i
   RewriteRule ^(.*)$ /foo/$1 [L]
 </IfModule>
 ```
+
+A disadvantage to this configuration is that--if this `.htaccess` file is changed, and the snippet is no longer in place or corrupted due to the update, then the site will no longer be accessible as it was. Thus, this type of change should be done when the site is managed or overseen by a competent tech person who understands this type of script. If this is not the case, then it may be better to place all of the site files in the root and have a one-to-one correspondence with the REQUEST_URI and the directory to which it points. 

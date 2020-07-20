@@ -12,6 +12,7 @@ This is typically _not_ the default. The default is usually to place all files i
 # Rewrite all requests to /foo
 <IfModule mod_rewrite.c>
   RewriteEngine on
+  RewriteCond %{SERVER_NAME} www.foo.tld
   RewriteCond %{REQUEST_URI} !^/foo/
   RewriteRule ^(.*)$ /foo/$1 [L]
 </IfModule>
